@@ -1,0 +1,4 @@
+<?php
+echo "Name: Jhon Carlo Reinald A. Lacaba <br>";
+print "Course: BSIT";
+?>

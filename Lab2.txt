@@ -1,0 +1,5 @@
+<?php
+echo "Welcome!";
+echo "This is PHP.";
+echo "Enjoy coding!";
+?>

@@ -1,0 +1,9 @@
+<?php
+$name = "Jhon Carlo";
+
+$age = 21;
+
+echo "Name: " . $name . "";
+
+echo "Age: " . $age;
+?>

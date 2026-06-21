@@ -1,0 +1,7 @@
+<?php
+$name1 = "Jhon Carlo";
+$age = 21; // Fixed case-sensitivity
+
+echo "Name: " . $name1 . " ";
+echo "Age: " . $age;
+?>
